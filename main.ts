@@ -1,22 +1,22 @@
-// Pajamas all day excuse, first entry.
-// Sixteen candidates were written this round.
-// The cancelled meeting line won the set.
-// Denial opens it: not still in pajamas.
-// Dressed for a meeting sounds respectable.
-// Cancelled by my couch is the twist.
-// The couch becomes the boss who called it off.
-// Work from home makes the scene instantly clear.
-// One sentence carries setup and punchline.
-// Specific furniture beats generic laziness.
-// The excuse confesses while sounding prepared.
-// Elastic waistbands were the runner-up angle.
-// Revision one: couch cancellation kept central.
-// Revision two: wording locked, no extra clauses.
-// Final check: one line, stands alone, done.
-// Edit one this session: couch as canceller confirmed.
-// Edit two this session: final line locked for submission.
+// Pajamas all day, final round rewrite.
+// Round two ranked 1521 of 2651, paid places ten.
+// Sixteen fresh candidates were written this round.
+// The noon outfit change won the set outright.
+// Denial first: not in pajamas all day.
+// Then the confession: a fresh pair at noon.
+// Like a professional lands the deadpan twist.
+// Specific time beats generic laziness again.
+// Couch meeting angle retired after round two.
+// Delivery driver line was the runner-up here.
+// Elastic waistband jokes felt too familiar.
+// One sentence, setup and punchline together.
+// Instantly readable on the first pass.
+// Revision one: noon kept as the pivot word.
+// Revision two: professional kept as final beat.
+// Edit one this session: noon pivot confirmed.
+// Edit two this session: final line locked for the final.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
-  "I am not still in pajamas; I am dressed for a meeting that got cancelled by my couch.";
+  "I'm not in pajamas all day — I changed into a fresh pair at noon, like a professional.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
